@@ -364,6 +364,8 @@ svg { fill: currentColor; }
 .sum-lead b { font-size: 16.5px; }
 .sum-warn { background: var(--c-warn-bg); border: 2px solid #f3c58f; }
 .sum-warn .sum-k { color: #a85a12; }
+.warn-note { margin: 6px 0 0; font-size: .78em; color: var(--c-text-sub); }
+.nobr { white-space: nowrap; }
 .demo-note { margin-top: 18px; font-size: 12px; color: var(--c-text-sub); }
 
 /* ---------- Value ---------- */
